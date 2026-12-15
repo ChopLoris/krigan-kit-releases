@@ -4,6 +4,10 @@
 
 > **Note:** This repository hosts official release installers and signed auto-update manifests only.
 
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/3ee209bd-827d-461e-84af-86495abc45eb" />
+
+
 ---
 
 ## ✨ Key Features
